@@ -1,7 +1,7 @@
 # PHP Slim + MongoDB Books API - Keploy Sample
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keploy/keploy/main/assets/keploy-logo-dark.svg" alt="Keploy Logo" width="200"/>
+  <img width="654" height="211" alt="image" src="https://github.com/user-attachments/assets/a13234d0-71fc-4cdb-856b-8362e17101ee" />
 </p>
 
 A sample Books REST API built with **PHP Slim Framework** and **MongoDB** database, demonstrating how to use **Keploy** for API testing through record and replay.
