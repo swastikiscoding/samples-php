@@ -1,7 +1,7 @@
 # PHP Slim Framework Samples with Keploy
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keploy/keploy/main/assets/keploy-logo-dark.svg" alt="Keploy Logo" width="200"/>
+  <img width="654" height="211" alt="image" src="https://github.com/user-attachments/assets/706f0911-40b3-4e75-a014-5987b9cdf25a" />
 </p>
 
 <p align="center">
