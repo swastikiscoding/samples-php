@@ -1,0 +1,35 @@
+services:
+  app:
+    build: .
+    container_name: slim-mongodb-app-1
+    ports:
+      - "8080:8080"
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+      - DB_NAME=booksdb
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - keploy-network
+
+  mongodb:
+    image: mongo:7.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost:27017/test --quiet
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - keploy-network
+
+networks:
+  keploy-network:
+    external: true
+
+volumes:
+  mongodb_data:

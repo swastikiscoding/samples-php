@@ -1,0 +1,41 @@
+services:
+  app:
+    build: .
+    container_name: slim-mysql-app-1
+    ports:
+      - "8080:8080"
+    environment:
+      - DB_HOST=mysql
+      - DB_PORT=3306
+      - DB_NAME=booksdb
+      - DB_USER=root
+      - DB_PASS=mysql
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - keploy-network
+
+  mysql:
+    image: mysql:8.0
+    environment:
+      - MYSQL_ROOT_PASSWORD=mysql
+      - MYSQL_DATABASE=booksdb
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-pmysql"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - keploy-network
+
+networks:
+  keploy-network:
+    external: true
+
+volumes:
+  mysql_data:
