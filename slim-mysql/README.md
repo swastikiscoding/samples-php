@@ -1,7 +1,7 @@
 # PHP Slim + MySQL Books API - Keploy Sample
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keploy/keploy/main/assets/keploy-logo-dark.svg" alt="Keploy Logo" width="200"/>
+  <img width="654" height="211" alt="image" src="https://github.com/user-attachments/assets/d021a8db-f772-466c-8060-5b4b4f51d6fa" />
 </p>
 
 A sample Books REST API built with **PHP Slim Framework** and **MySQL** database, demonstrating how to use **Keploy** for API testing through record and replay.
