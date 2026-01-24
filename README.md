@@ -11,8 +11,7 @@
 <p align="center">
   <a href="https://keploy.io">Website</a> •
   <a href="https://keploy.io/docs">Documentation</a> •
-  <a href="https://github.com/keploy/keploy">GitHub</a> •
-  <a href="https://discord.gg/keploy">Discord</a>
+  <a href="https://github.com/keploy/keploy">GitHub</a>
 </p>
 
 ---
@@ -305,8 +304,5 @@ If you find these samples helpful, please give us a star! ⭐
 <p align="center">
   <a href="https://github.com/keploy/keploy">
     <img src="https://img.shields.io/github/stars/keploy/keploy?style=social" alt="GitHub stars">
-  </a>
-  <a href="https://discord.gg/keploy">
-    <img src="https://img.shields.io/discord/925262226626719845?label=Discord&logo=discord&logoColor=white" alt="Discord">
   </a>
 </p>
