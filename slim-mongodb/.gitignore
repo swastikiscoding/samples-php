@@ -1,4 +1,5 @@
 /vendor/
+/keploy/
 .env
 .env.*
 node_modules/
